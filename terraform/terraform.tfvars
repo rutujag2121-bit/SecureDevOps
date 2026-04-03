@@ -1,0 +1,8 @@
+project_id          = "my-project-crypto-472209"
+project_name        = "devops-app"
+region              = "us-central1"
+zone                = "us-central1-a"
+machine_type        = "e2-standard-4"
+environment         = "dev"
+ssh_user            = "ubuntu"
+ssh_public_key_path = "C:\\Users\\HP\\.ssh\\id_rsa.pub"
